@@ -5,7 +5,7 @@ Animation patterns and best practices for Next.js/React applications. Based on E
 ## Installation
 
 ```bash
-git clone https://github.com/delphi-ai/animate-skill ~/.claude/skills/animate
+npx skills add https://github.com/delphi-ai/animate-skill --skill animate
 ```
 
 ## What's Included
